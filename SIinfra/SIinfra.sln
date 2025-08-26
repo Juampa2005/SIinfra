@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SIInfra.web", "SIInfra.web\SIInfra.web.csproj", "{7B4A55E5-183A-4F46-9D0F-3623DCB7CC99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SIinfra,Shared", "SIinfra,Shared\SIinfra,Shared.csproj", "{16EDDBE7-C74A-45E9-A5E7-9ADBD7528752}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7B4A55E5-183A-4F46-9D0F-3623DCB7CC99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B4A55E5-183A-4F46-9D0F-3623DCB7CC99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B4A55E5-183A-4F46-9D0F-3623DCB7CC99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B4A55E5-183A-4F46-9D0F-3623DCB7CC99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16EDDBE7-C74A-45E9-A5E7-9ADBD7528752}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16EDDBE7-C74A-45E9-A5E7-9ADBD7528752}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16EDDBE7-C74A-45E9-A5E7-9ADBD7528752}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16EDDBE7-C74A-45E9-A5E7-9ADBD7528752}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {88F6BFEF-4AC7-4FB0-90FE-567B053CABF0}
+	EndGlobalSection
+EndGlobal
